@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Availability | Barten Accounting Inc.</title>
+  <meta name="description" content="See open appointment times for Barten Accounting Inc. in Marlton, NJ, then call to book.">
+  <meta property="og:title" content="Availability | Barten Accounting Inc.">
+  <meta property="og:description" content="See open appointment times for Barten Accounting Inc. in Marlton, NJ, then call to book.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Barten Accounting</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      <nav class="links"><a href="index.html">Home</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a><a href="availability.html" class="active">Availability</a><a href="portal.html">Client Portal</a></nav>
+    </div>
+  </header>
+  <section class="hero"><div class="wrap">
+    <p class="eyebrow">Barten Accounting Inc.</p>
+    <h1>Availability</h1>
+    <p class="tagline">See what's open, then give us a call to book your time.</p>
+    
+  </div></section>
+  <main>
+    <section class="wrap sec">
+      <h2>Our Availability</h2>
+      <p class="muted-p">Take a look at the calendar to see which days and times are open. <strong>To book, call us at <a href="tel:+18562352693">(856) 235-2693</a></strong> and tell us the time you'd like.</p>
+      <!-- EDIT: paste your Google Calendar embed link in data-src below, in place of PASTE-CALENDAR-LINK-HERE -->
+      <div class="booking" id="booking" data-src="PASTE-CALENDAR-LINK-HERE">
+        <iframe id="booking-frame" title="Availability calendar" loading="lazy"></iframe>
+        <div class="booking-fallback" id="booking-fallback">
+          <h3>Calendar coming soon</h3>
+          <p>Please call <a href="tel:+18562352693">(856) 235-2693</a> to schedule.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap sec">
+      <div class="cta">
+        <div><h2 class="light nobar">Call to schedule</h2><p>Tell us the day and time you see on the calendar.</p></div>
+        <a class="btn" href="tel:+18562352693">Call (856) 235-2693</a>
+      </div>
+    </section>
+
+    <section class="wrap sec">
+      <div class="cards">
+        <article class="card"><h3>Location</h3><address>3 Erindale Dr<br>Marlton, NJ 08053</address></article>
+        <article class="card"><h3>Email</h3><p><a href="mailto:pattibarten@comcast.net">pattibarten@comcast.net</a><br><a href="mailto:dpoplau@comcast.net">dpoplau@comcast.net</a></p></article>
+        <article class="card"><h3>What to bring</h3><p>See our <a href="resources.html#checklist">document checklist</a>.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot-grid">
+      <div><h4>Barten Accounting Inc.</h4><p>3 Erindale Dr<br>Marlton, NJ 08053</p></div>
+      <div><h4>Contact</h4><p><a href="tel:+18562352693">(856) 235-2693</a><br><a href="mailto:pattibarten@comcast.net">pattibarten@comcast.net</a><br><a href="mailto:dpoplau@comcast.net">dpoplau@comcast.net</a></p></div>
+      <div><h4>Pages</h4><p><a href="index.html">Home</a><br><a href="resources.html">Resources</a><br><a href="contact.html">Contact</a><br><a href="availability.html">Availability</a><br><a href="portal.html">Client Portal</a></p></div>
+    </div>
+    <div class="wrap foot-bottom">
+      <p>&copy; <span id="year">2026</span> Barten Accounting Inc. All rights reserved.</p>
+      <p class="small">This website is for general information and is not tax or legal advice.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
